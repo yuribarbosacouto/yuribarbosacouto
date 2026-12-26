@@ -7,53 +7,32 @@
   <a href="https://www.linkedin.com/in/yuri-barbosa-couto/"><img src="https://img.shields.io/badge/LINKEDIN-Conectar-171b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=b59afa" alt="Conectar no LinkedIn" /></a>
 </p>
 
-### Um pouco de mim
+# Olá, eu sou Yuri Barbosa Couto 👋
 
-<img align="right" src="https://avatars.githubusercontent.com/u/272637895?v=4" width="100" height="100" alt="Foto de Yuri no GitHub" />
+Analista de backoffice em transição para tecnologia, estudante de Análise e Desenvolvimento de Sistemas (ADS) no Rio de Janeiro. Minha experiência com processos, dados e atendimento me levou a estudar programação para automatizar tarefas e construir soluções úteis.
 
-Sou o **Yuri**, do Rio de Janeiro, estudante de **Análise e Desenvolvimento de Sistemas**.
+## 🎓 Formação
 
-Gosto da ideia de usar tecnologia para facilitar o dia a dia. Por aqui, compartilho estudos, exploro possibilidades e vou construindo minha base em programação.
+- **Análise e Desenvolvimento de Sistemas** — em andamento (previsão: 2027)
+- Destaques acadêmicos: Estruturas de Dados e Orientação a Objetos (nota 10), Fundamentos de Redes de Computadores (9,0) e Introdução à Programação (8,0)
 
-Um espaço para registrar descobertas, testar ideias e compartilhar o que aprendo.
+## 🛠️ Tecnologias e estudos
 
-<br clear="right" />
+- Python (lógica, orientação a objetos, estruturas de dados)
+- Análise de dados com Python (pandas e gráficos)
+- HTML, CSS e JavaScript (estudos)
+- Git e GitHub
 
-### No meu radar
+## 📌 Projetos
 
-**Programação** · entender o código, não só ver funcionando.<br/>
-**Dados** · aprender a organizar, consultar e conectar informações.<br/>
-**Automação** · transformar tarefas repetitivas em processos mais simples.
+- **[E-commerce em Python](https://github.com/yuribarbosacouto/portfolio-ecommerce-ads)** — reconstrução acadêmica de um projeto de ADS: catálogo, carrinho e checkout com dados fictícios e testes automatizados.
+- **[Análise de dados de varejo](https://github.com/yuribarbosacouto/analise-dados-varejo)** — reconstrução acadêmica com dados sintéticos: indicadores de vendas e gráficos gerados por script.
+- **[Modelo OO de service desk](https://github.com/yuribarbosacouto/modelo-oo-service-desk)** — reconstrução acadêmica de modelagem orientada a objetos (chamados, SLA e fila de atendimento), com testes.
+- **[OpsFlow Service Desk](https://github.com/yuribarbosacouto/opsflow-service-desk)** e **Cashback** — projetos autorais em desenvolvimento.
 
-### O que estou estudando
+> Os projetos marcados como reconstrução acadêmica foram refeitos para portfólio a partir dos temas estudados em ADS, com dados sintéticos/fictícios — sem dados reais de clientes ou empresas.
 
-<p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
-</p>
+## 📫 Contato
 
-Além das linguagens: lógica, banco de dados, orientação a objetos e requisitos.
-
-<details>
-<summary><strong>Também fazem parte da minha bagagem</strong></summary>
-
-Power Apps, Power Automate e Microsoft Office, a partir da minha experiência profissional. Power BI em nível de familiaridade básica.
-
-</details>
-
-### Explore por aqui
-
-[Estudos e experimentos →](https://github.com/yuribarbosacouto?tab=repositories)
-
-<details>
-<summary>Uma nota sobre os projetos</summary>
-
-Alguns repositórios tiveram apoio significativo de IA. Eles são experimentos e não representam domínio independente de todas as tecnologias utilizadas. Não publico código ou dados internos de empresas.
-
-</details>
-
----
-
-<p align="center"><sub>Aprender, testar, entender. Uma etapa de cada vez.</sub></p>
+- GitHub: [@yuribarbosacouto](https://github.com/yuribarbosacouto)
+- LinkedIn: [Yuri Barbosa Couto](https://www.linkedin.com/in/yuri-barbosa-couto/)
