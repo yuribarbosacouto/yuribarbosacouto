@@ -7,38 +7,29 @@
   <a href="https://www.linkedin.com/in/yuri-barbosa-couto/"><img src="https://img.shields.io/badge/LINKEDIN-Conectar-171b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=b59afa" alt="Conectar no LinkedIn" /></a>
 </p>
 
-# Yuri Barbosa Couto
+# Olá! Eu sou o Yuri 👋
 
-Backoffice, dados e automação — em transição para tecnologia, estudando Análise e Desenvolvimento de Sistemas (ADS).
+Estudante de Análise e Desenvolvimento de Sistemas, com experiência em backoffice e interesse em dados, automação e desenvolvimento de software.
 
-Trabalho com processos administrativos e operacionais (backoffice), onde lido diariamente com dados, planilhas, conferências e rotinas que pedem organização e precisão. Estou usando essa experiência como base para migrar para a área de tecnologia: estudo programação e análise de dados e construo projetos que conectam o que já faço no trabalho com o que estou aprendendo.
+## Sobre mim
 
-## O que estou estudando e praticando
+- 🎓 Estudando ADS — disciplinas em andamento/concluídas com bom desempenho (Estruturas de Dados e OO: 10; Redes: 9,0; Introdução à Programação: 8,0)
+- 💼 Experiência com backoffice, atendimento e rotinas operacionais
+- 📊 Interesse em análise de dados, automação de processos e desenvolvimento web
+- 🐍 Estudando e praticando Python, SQL, HTML/CSS e JavaScript
 
-- Python: lógica, estruturas de dados, orientação a objetos e automação de tarefas
-- Análise de dados: pandas, limpeza de dados, indicadores e gráficos
-- Banco de dados e SQL (estudos)
-- Git e GitHub
+## Projetos em destaque
 
-## Projetos
+- **[OpsFlow Service Desk](https://github.com/yuribarbosacouto/opsflow-service-desk)** — sistema de chamados/service desk
+- **[Portfólio E-commerce (ADS)](https://github.com/yuribarbosacouto/portfolio-ecommerce-ads)** — projeto reconstruído de ADS (Python, dados fictícios)
+- **[Análise de Dados de Varejo](https://github.com/yuribarbosacouto/analise-dados-varejo)** — análise com Python e dados sintéticos
+- **[Modelo OO Service Desk](https://github.com/yuribarbosacouto/modelo-oo-service-desk)** — modelagem orientada a objetos
 
-### [OpsFlow Service Desk](https://github.com/yuribarbosacouto/opsflow-service-desk)
-Aplicação de service desk com demo pública, testes automatizados e CI. Projeto principal do portfólio.
+## Tecnologias
 
-### [Portfólio E-commerce (ADS)](https://github.com/yuribarbosacouto/portfolio-ecommerce-ads)
-Reconstrução acadêmica de projeto de ADS: loja virtual em Python (catálogo, carrinho, pedidos, estoque e relatórios) com dados fictícios e testes automatizados.
-
-### [Análise de Dados — Varejo](https://github.com/yuribarbosacouto/analise-dados-varejo)
-Reconstrução acadêmica de projeto de ADS: análise de vendas com dados sintéticos usando pandas, com gráficos e relatório de insights.
-
-### [Modelo OO — Service Desk](https://github.com/yuribarbosacouto/modelo-oo-service-desk)
-Reconstrução acadêmica de projeto de ADS: modelagem orientada a objetos de um service desk (chamados, SLA, filas e relatórios) com testes automatizados.
-
-## Transparência
-
-Os projetos marcados como "reconstrução acadêmica" foram refeitos para portfólio a partir dos temas e conceitos estudados em ADS. Eles usam dados sintéticos/fictícios gerados para demonstração — nenhum dado real de empresa ou cliente é utilizado.
+Python · SQL · HTML · CSS · JavaScript · Git · GitHub
 
 ## Contato
 
-- GitHub: https://github.com/yuribarbosacouto
 - LinkedIn: https://www.linkedin.com/in/yuri-barbosa-couto/
+- GitHub: https://github.com/yuribarbosacouto
