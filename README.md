@@ -7,29 +7,32 @@
   <a href="https://www.linkedin.com/in/yuri-barbosa-couto/"><img src="https://img.shields.io/badge/LINKEDIN-Conectar-171b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=b59afa" alt="Conectar no LinkedIn" /></a>
 </p>
 
-# Olá! Eu sou o Yuri 👋
+# Olá, eu sou Yuri Barbosa Couto 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas, com experiência em backoffice e interesse em dados, automação e desenvolvimento de software.
+Analista de backoffice em transição para tecnologia, estudante de Análise e Desenvolvimento de Sistemas (ADS) no Rio de Janeiro. Minha experiência com processos, dados e atendimento me levou a estudar programação para automatizar tarefas e construir soluções úteis.
 
-## Sobre mim
+## 🎓 Formação
 
-- 🎓 Estudando ADS — disciplinas em andamento/concluídas com bom desempenho (Estruturas de Dados e OO: 10; Redes: 9,0; Introdução à Programação: 8,0)
-- 💼 Experiência com backoffice, atendimento e rotinas operacionais
-- 📊 Interesse em análise de dados, automação de processos e desenvolvimento web
-- 🐍 Estudando e praticando Python, SQL, HTML/CSS e JavaScript
+- **Análise e Desenvolvimento de Sistemas** — em andamento (previsão: 2027)
+- Destaques acadêmicos: Estruturas de Dados e Orientação a Objetos (nota 10), Fundamentos de Redes de Computadores (9,0) e Introdução à Programação (8,0)
 
-## Projetos em destaque
+## 🛠️ Tecnologias e estudos
 
-- **[OpsFlow Service Desk](https://github.com/yuribarbosacouto/opsflow-service-desk)** — sistema de chamados/service desk
-- **[Portfólio E-commerce (ADS)](https://github.com/yuribarbosacouto/portfolio-ecommerce-ads)** — projeto reconstruído de ADS (Python, dados fictícios)
-- **[Análise de Dados de Varejo](https://github.com/yuribarbosacouto/analise-dados-varejo)** — análise com Python e dados sintéticos
-- **[Modelo OO Service Desk](https://github.com/yuribarbosacouto/modelo-oo-service-desk)** — modelagem orientada a objetos
+- Python (lógica, orientação a objetos, estruturas de dados)
+- Análise de dados com Python (pandas e gráficos)
+- HTML, CSS e JavaScript (estudos)
+- Git e GitHub
 
-## Tecnologias
+## 📌 Projetos
 
-Python · SQL · HTML · CSS · JavaScript · Git · GitHub
+- **[E-commerce em Python](https://github.com/yuribarbosacouto/portfolio-ecommerce-ads)** — reconstrução acadêmica de um projeto de ADS: catálogo, carrinho e checkout com dados fictícios e testes automatizados.
+- **[Análise de dados de varejo](https://github.com/yuribarbosacouto/analise-dados-varejo)** — reconstrução acadêmica com dados sintéticos: indicadores de vendas e gráficos gerados por script.
+- **[Modelo OO de service desk](https://github.com/yuribarbosacouto/modelo-oo-service-desk)** — reconstrução acadêmica de modelagem orientada a objetos (chamados, SLA e fila de atendimento), com testes.
+- **[OpsFlow Service Desk](https://github.com/yuribarbosacouto/opsflow-service-desk)** e **Cashback** — projetos autorais em desenvolvimento.
 
-## Contato
+> Os projetos marcados como reconstrução acadêmica foram refeitos para portfólio a partir dos temas estudados em ADS, com dados sintéticos/fictícios — sem dados reais de clientes ou empresas.
 
-- LinkedIn: https://www.linkedin.com/in/yuri-barbosa-couto/
-- GitHub: https://github.com/yuribarbosacouto
+## 📫 Contato
+
+- GitHub: [@yuribarbosacouto](https://github.com/yuribarbosacouto)
+- LinkedIn: [Yuri Barbosa Couto](https://www.linkedin.com/in/yuri-barbosa-couto/)
