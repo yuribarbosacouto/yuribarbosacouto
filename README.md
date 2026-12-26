@@ -9,31 +9,23 @@
 
 # Yuri Barbosa Couto
 
-**Backoffice, dados e automação** — em transição para tecnologia, estudando Análise e Desenvolvimento de Sistemas (Unigranrio, 2026–2028).
+Estudante de **Análise e Desenvolvimento de Sistemas** (Unigranrio/Afya, PROUNI – 4º período em 2027/1, coeficiente 79,74), de São João de Meriti/RJ. Experiência administrativa e de backoffice (Bradesco Seguros e Auto Viação 1001, como jovem aprendiz administrativo) e de logística freelancer (Mercado Livre, desde ago/2026). Busco estágio ou posição júnior/assistente em tecnologia, dados ou administrativo com automação.
 
-Experiência em operações de backoffice e atendimento, onde lido diariamente com sistemas, conferências e rotinas que dependem de organização e atenção a detalhes. Estou construindo base em programação e análise de dados para automatizar processos e evoluir para funções de tecnologia.
+## Projetos em destaque
 
-## Projetos
+- **[E-commerce (Programação Web)](https://github.com/yuribarbosacouto/portfolio-ecommerce-ads)** — sistema completo reconstruído a partir do projeto acadêmico avaliado em 25/25: catálogo, cadastro/login com PBKDF2, carrinho, checkout transacional e pagamento simulado, só com biblioteca padrão do Python e testes automatizados.
+- **[Análise de clientes no varejo (Ciência de Dados, nota 91,10)](https://github.com/yuribarbosacouto/analise-dados-varejo)** — análise reproduzível com dados sintéticos: modelagem, consultas SQL, pandas e gráficos respondendo perguntas de negócio.
+- **[Modelo de service desk (Análise e Projeto OO)](https://github.com/yuribarbosacouto/modelo-oo-service-desk)** — modelagem orientada a objetos executável: herança/polimorfismo, máquina de estados de chamados, SLA por prioridade e despacho balanceado, com diagrama de classes e testes.
+- **[OpsFlow Service Desk](https://github.com/yuribarbosacouto/opsflow-service-desk)** e **Cashback** — projetos já públicos neste perfil.
 
-- **[OpsFlow Service Desk](https://github.com/yuribarbosacouto/opsflow-service-desk)** — aplicação de service desk com demo pública, testes automatizados e CI. Projeto principal.
-- **[Portfólio E-commerce (ADS)](https://github.com/yuribarbosacouto/portfolio-ecommerce-ads)** — reconstrução acadêmica: loja virtual em Python com catálogo, carrinho, pedidos, estoque, relatórios e testes (dados fictícios).
-- **[Análise de Dados — Varejo](https://github.com/yuribarbosacouto/analise-dados-varejo)** — reconstrução acadêmica: análise de vendas com dados sintéticos, pandas, gráficos e relatório de insights.
-- **[Modelo OO — Service Desk](https://github.com/yuribarbosacouto/modelo-oo-service-desk)** — reconstrução acadêmica: modelagem orientada a objetos de chamados, SLA, filas e relatórios, com testes.
+## O que sei fazer
 
-> Projetos marcados como "reconstrução acadêmica" foram refeitos para portfólio a partir dos temas estudados em ADS, com dados sintéticos/fictícios — sem dados reais de empresas ou clientes.
-
-## Tecnologias e estudos
-
-- Python (lógica, OO, estruturas de dados, automação)
-- Análise de dados: pandas, indicadores e gráficos
-- Banco de dados e SQL (estudos)
-- Git e GitHub
+- **Dados e automação:** Excel avançado, Power Apps, Power Automate, SQL, Python (análise com pandas)
+- **Desenvolvimento:** Python, JavaScript, HTML/CSS, lógica de programação, POO, banco de dados
+- **Backoffice:** documentos e cadastros, planilhas de controle, conferência e expedição logística
 
 ## Formação
 
-- Análise e Desenvolvimento de Sistemas — Unigranrio (em andamento, 2026–2028)
-
-## Contato
-
-- LinkedIn: https://www.linkedin.com/in/yuri-barbosa-couto/
-- GitHub: https://github.com/yuribarbosacouto
+- ADS – Unigranrio/Afya (2025– ), PROUNI; destaques: Ciência de Dados 91,10 · Análise e Projeto OO 85,66 · Programação Web 82,60
+- Programação – Grau Técnico (concluído em 2024): lógica, HTML, CSS, JavaScript, SQL
+- Arco Administrativo – CIEE Rio (2026)
